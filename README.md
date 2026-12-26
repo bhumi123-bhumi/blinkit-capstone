@@ -5,22 +5,22 @@ This project finds where Blinkit's 10-minute promise breaks and which three fixe
 ## How to run
 Run these commands from the main folder, in this order:
 
-
+```
 python3 -m pip install -r requirements.txt
 python3 generate_data.py
 python3 code/part_a.py
 python3 code/part_b.py
 python3 code/part_c.py
-
+```
 
 On Windows, use python in place of python3.
 
 ## Data fingerprint
-
+```
 orders_raw.csv rows = 9060
 sum of items = 37016
 sum of store_id = 59229
-
+```
 
 ## Why each cleaning rule is reasonable
 1. *Remove duplicates:* the same order should not be counted twice.

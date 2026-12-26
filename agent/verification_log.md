@@ -19,7 +19,7 @@ I checked ChatGPT's guided reply (agent/run_1.md) against my own files in output
 1. *Guided reply, wrong statement:* ChatGPT said the minutes saved per order were not provided. The grounding pack had this information, for example 2.5454 minutes for an evening order.
 2. *Guided reply, weak recommendation:* ChatGPT put the shorter radius first because it has the largest total. It did not explain that this is only 9028.5037 ÷ 8734 = 1.0337 minutes per order. My guidelines say to look at the savings per order and the worst cells too.
 3. *Guided reply, missing information:* ChatGPT listed Whitefield Lunch as a problem, but it did not say that none of the three fixes directly solves it.
-4. *Baseline reply, facts not in my data:* ChatGPT talked about BKC and Nerul, and said more than 70% of deliveries are completed within 15 minutes. These are not in my data or my outputs.
+4. *Baseline reply, facts not in my data:* ChatGPT talked about BKC and Nerul, and said delivery estimates in Nerul are around 14 minutes. These are not in my data or my outputs.
 5. *Baseline reply, causes without proof:* ChatGPT gave traffic, order batching and missing stock as causes of the delays. My data does not have these columns, so I cannot support this.
 
 ## Baseline and guided reply compared
